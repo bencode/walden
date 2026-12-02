@@ -8,8 +8,6 @@ const posts = defineCollection({
     title: z.string(),
     summary: z.string(),
     date: z.coerce.date(),
-    // essay 长文 · thought 想法 · update 动态 · log 记录
-    kind: z.enum(['essay', 'thought', 'update', 'log']).default('essay'),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),

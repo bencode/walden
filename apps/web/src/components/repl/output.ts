@@ -2,7 +2,7 @@
 
 import prelude from './prelude.scm?raw'
 
-export type ReplPost = { title: string; date: string; kind: string; href: string }
+export type ReplPost = { title: string; date: string; href: string }
 export type ReplData = { posts: ReplPost[]; places: Record<string, string> }
 export type Effect = { type: string; args: string[] }
 export type Evaluation = { value?: unknown; error?: string; effect: Effect | null }
@@ -12,12 +12,6 @@ export type Biwa = typeof import('biwascheme').default
 
 type SchemePair = { car: { name?: string }; to_array(): unknown[] }
 
-const KINDS: Record<string, string> = {
-  essay: '长文',
-  thought: '想法',
-  update: '动态',
-  log: '记录',
-}
 const HELP: ReadonlyArray<[string, string]> = [
   ["(what's new)", '最近写了什么'],
   ["(who's qijun)", '我是谁'],
@@ -57,7 +51,7 @@ const effectOutput = (effect: Effect, data: ReplData, host: string): Output => {
         ).join('') + line('也可以写任意 Scheme。', 'repl-dim'),
     }),
     who: () => ({
-      block: line('Qijun，网名大鱼。') + line('在这里写长文、想法、动态和记录。', 'repl-dim'),
+      block: line('Qijun，网名大鱼。') + line('在这里写文章。', 'repl-dim'),
     }),
     where: () => ({
       block: Object.entries(data.places)
@@ -73,14 +67,12 @@ const effectOutput = (effect: Effect, data: ReplData, host: string): Output => {
 
 // Visitors can build their own (post …) lists, so every field is coerced and the link checked.
 const postLine = (B: Biwa, p: SchemePair) => {
-  const [title = '', date = '', kind = '', href = ''] = p
+  const [title = '', date = '', href = ''] = p
     .to_array()
     .slice(1)
     .map((x) => B.to_display(x) as string)
   const link = isSafeUrl(href) ? `<a href="${esc(href)}">${esc(title)}</a>` : esc(title)
-  return line(
-    `${esc(date.slice(5))}  ${link} <span class="repl-dim">${esc(KINDS[kind] ?? kind)}</span>`,
-  )
+  return line(`${esc(date.slice(5))}  ${link}`)
 }
 
 const valueOutput = (B: Biwa, value: unknown): Output => {
