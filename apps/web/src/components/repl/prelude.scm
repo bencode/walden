@@ -3,12 +3,10 @@
 
 (define-macro (λ . body) `(lambda ,@body))
 
-;; 文章是数据：(post 标题 日期 类型 地址)
+;; 文章是数据：(post 标题 日期 地址)
 (define (title p) (list-ref p 1))
 (define (date p) (list-ref p 2))
-(define (kind p) (list-ref p 3))
-(define (url p) (list-ref p 4))
-(define (essay? p) (eq? (kind p) 'essay))
+(define (url p) (list-ref p 3))
 (define (take xs n) (if (or (= n 0) (null? xs)) '() (cons (car xs) (take (cdr xs) (- n 1)))))
 
 (define (open p) (js-open (url p)))

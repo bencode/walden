@@ -9,7 +9,6 @@ const data: ReplData = {
     .map((post) => ({
       title: post.data.title,
       date: post.data.date.toISOString().slice(0, 10),
-      kind: post.data.kind,
       href: `/posts/${post.id}/`,
     })),
   places: { blog: '/', lab: 'https://lab.qijun.io/', github: 'https://github.com/bencode' },

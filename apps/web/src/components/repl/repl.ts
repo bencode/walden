@@ -24,7 +24,7 @@ export const loadScheme = async (data: ReplData): Promise<Scheme> => {
   let effect: Effect | null = null
   let lastError: { message?: string } | null = null
   B.define_libfunc('js-posts', 0, 0, () =>
-    B.List(...data.posts.map((p) => B.List(B.Sym('post'), p.title, p.date, B.Sym(p.kind), p.href))),
+    B.List(...data.posts.map((p) => B.List(B.Sym('post'), p.title, p.date, p.href))),
   )
   for (const type of EFFECTS) {
     B.define_libfunc(`js-${type}`, 0, 2, (args: unknown[]) => {
