@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 292" width="680" height="292" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
+<title>编好号的一块：上下两边是蓝色列号，左右两边是红色行号；右侧是模型的回答，第 3 行第 5 列的 2.43 用线连到表中对应的格</title>
+<defs><marker id="arrow-52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52514e"/></marker><marker id="arrow-d4483b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d4483b"/></marker><marker id="arrow-2f7a3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7a3b"/></marker><marker id="arrow-2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6fdf"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="291" rx="8" fill="#fcfcfb" stroke="#d9d6cf"/>
+<rect x="20" y="28" width="404" height="222" rx="0" fill="#ffffff" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="48" y="58" width="348" height="162" rx="0" fill="#f6f1e4"/>
+<line x1="48" y1="58" x2="48" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="108" y1="58" x2="108" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="196" y1="58" x2="196" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="236" y1="58" x2="236" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="276" y1="58" x2="276" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="316" y1="58" x2="316" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="356" y1="58" x2="356" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="396" y1="58" x2="396" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="58" x2="396" y2="58" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="84" x2="396" y2="84" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="118" x2="396" y2="118" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="152" x2="396" y2="152" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="186" x2="396" y2="186" stroke="#9fb0c4" stroke-width="0.9"/>
+<line x1="48" y1="220" x2="396" y2="220" stroke="#9fb0c4" stroke-width="0.9"/>
+<text x="78.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">1</text>
+<text x="78.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">1</text>
+<text x="152.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">2</text>
+<text x="152.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">2</text>
+<text x="216.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">3</text>
+<text x="216.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">3</text>
+<text x="256.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">4</text>
+<text x="256.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">4</text>
+<text x="296.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">5</text>
+<text x="296.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">5</text>
+<text x="336.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">6</text>
+<text x="336.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">6</text>
+<text x="376.0" y="48" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">7</text>
+<text x="376.0" y="240" font-size="14" fill="#2f6fdf" text-anchor="middle" font-weight="600">7</text>
+<text x="78.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">检验项目</text>
+<text x="152.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">判定基准</text>
+<text x="216.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">1</text>
+<text x="256.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">2</text>
+<text x="296.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">3</text>
+<text x="336.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">10:00</text>
+<text x="376.0" y="76" font-size="12" fill="#5b6a80" text-anchor="middle">12:00</text>
+<text x="54" y="107" font-size="12" fill="#5b6a80" text-anchor="start">外观</text>
+<text x="114" y="107" font-size="12" fill="#5b6a80" text-anchor="start">无划痕</text>
+<text x="216.0" y="107" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 216.0 107)">√</text>
+<text x="256.0" y="107" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 256.0 107)">√</text>
+<text x="296.0" y="107" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 296.0 107)">√</text>
+<text x="336.0" y="107" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 336.0 107)">√</text>
+<text x="34" y="107" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">1</text>
+<text x="410" y="107" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">1</text>
+<text x="54" y="141" font-size="12" fill="#5b6a80" text-anchor="start">装配</text>
+<text x="114" y="141" font-size="12" fill="#5b6a80" text-anchor="start">无松动</text>
+<text x="216.0" y="141" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 216.0 141)">√</text>
+<text x="296.0" y="141" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 296.0 141)">√</text>
+<text x="336.0" y="141" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 336.0 141)">√</text>
+<text x="34" y="141" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">2</text>
+<text x="410" y="141" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">2</text>
+<text x="54" y="175" font-size="12" fill="#5b6a80" text-anchor="start">槽宽</text>
+<text x="114" y="175" font-size="12" fill="#5b6a80" text-anchor="start">2.40 ± 0.05</text>
+<text x="216.0" y="175" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 216.0 175)">2.41</text>
+<text x="296.0" y="175" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 296.0 175)">2.43</text>
+<text x="376.0" y="175" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 376.0 175)">2.40</text>
+<text x="34" y="175" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">3</text>
+<text x="410" y="175" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">3</text>
+<text x="54" y="209" font-size="12" fill="#5b6a80" text-anchor="start">槽深</text>
+<text x="114" y="209" font-size="12" fill="#5b6a80" text-anchor="start">1.15 ± 0.05</text>
+<text x="216.0" y="209" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 216.0 209)">1.16</text>
+<text x="256.0" y="209" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 256.0 209)">1.14</text>
+<text x="336.0" y="209" font-size="16" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(-2 336.0 209)">1.15</text>
+<text x="34" y="209" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">4</text>
+<text x="410" y="209" font-size="14" fill="#d4483b" text-anchor="middle" font-weight="600">4</text>
+<rect x="278" y="154" width="36" height="30" rx="2" fill="none" stroke="#2f7a3b" stroke-width="1.8"/>
+<text x="460" y="48" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="600">模型的回答（第 3、4 行）</text>
+<rect x="460" y="58" width="200" height="162" rx="4" fill="#f1f0ec" stroke="#d9d6cf" stroke-width="1"/>
+<text x="472" y="78.0" font-size="13" fill="#0b0b0b" text-anchor="start">行号 3　槽宽</text>
+<text x="488" y="96.5" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">3: 2.41</text>
+<text x="488" y="115.0" font-size="13" fill="#2f7a3b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">5: 2.43</text>
+<text x="488" y="133.5" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">7: 2.40</text>
+<text x="472" y="152.0" font-size="13" fill="#0b0b0b" text-anchor="start">行号 4　槽深</text>
+<text x="488" y="170.5" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">3: 1.16</text>
+<text x="488" y="189.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">4: 1.14</text>
+<text x="488" y="207.5" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">6: 1.15</text>
+<rect x="482" y="101.0" width="84" height="19" rx="2" fill="none" stroke="#2f7a3b" stroke-width="1.4"/>
+<path d="M314 162 C396 138 430 111.0 480 111.0" fill="none" stroke="#2f7a3b" stroke-width="1.4" marker-end="url(#arrow-2f7a3b)"/>
+<text x="24" y="274" font-size="13" fill="#52514e" text-anchor="start">第 3 行、第 5 列的格里写着 2.43。空着的格不出现在回答里。</text>
+</svg>
