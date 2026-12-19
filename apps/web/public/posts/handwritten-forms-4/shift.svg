@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" width="680" height="296" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
+<title>错行：千问第 5 行的判定基准是 2.40 ± 0.05，DeepSeek 第 5 行报的是 1.15 ± 0.05，恰好是千问第 6 行的，说明有一家的行号错开了一行</title>
+<defs><marker id="arrow-52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52514e"/></marker><marker id="arrow-d4483b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d4483b"/></marker><marker id="arrow-2f7a3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7a3b"/></marker><marker id="arrow-2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6fdf"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="295" rx="8" fill="#fcfcfb" stroke="#d9d6cf"/>
+<text x="40" y="34" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">千问</text>
+<rect x="40" y="46" width="232" height="26" rx="0" fill="#f1f0ec"/>
+<text x="52" y="64" font-size="12" fill="#52514e" text-anchor="start">行号</text>
+<text x="104" y="64" font-size="12" fill="#52514e" text-anchor="start">判定基准</text>
+<line x1="40" y1="72" x2="272" y2="72" stroke="#d9d6cf" stroke-width="1"/>
+<text x="60" y="92" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">4</text>
+<text x="104" y="92" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">无松动</text>
+<line x1="40" y1="102" x2="272" y2="102" stroke="#d9d6cf" stroke-width="1"/>
+<text x="60" y="122" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">5</text>
+<text x="104" y="122" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">2.40 ± 0.05</text>
+<rect x="40" y="132" width="232" height="30" rx="0" fill="#dcefd9"/>
+<line x1="40" y1="132" x2="272" y2="132" stroke="#d9d6cf" stroke-width="1"/>
+<text x="60" y="152" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">6</text>
+<text x="104" y="152" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">1.15 ± 0.05</text>
+<line x1="40" y1="162" x2="272" y2="162" stroke="#d9d6cf" stroke-width="1"/>
+<text x="60" y="182" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">7</text>
+<text x="104" y="182" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">60 ~ 80</text>
+<line x1="40" y1="192" x2="272" y2="192" stroke="#d9d6cf" stroke-width="1"/>
+<text x="60" y="212" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">8</text>
+<text x="104" y="212" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">清晰、完整</text>
+<line x1="40" y1="222" x2="272" y2="222" stroke="#d9d6cf" stroke-width="1"/>
+<text x="400" y="34" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">DeepSeek（行号都小了 1）</text>
+<rect x="400" y="46" width="232" height="26" rx="0" fill="#f1f0ec"/>
+<text x="412" y="64" font-size="12" fill="#52514e" text-anchor="start">行号</text>
+<text x="464" y="64" font-size="12" fill="#52514e" text-anchor="start">判定基准</text>
+<line x1="400" y1="72" x2="632" y2="72" stroke="#d9d6cf" stroke-width="1"/>
+<text x="420" y="92" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">4</text>
+<text x="464" y="92" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">2.40 ± 0.05</text>
+<rect x="400" y="102" width="232" height="30" rx="0" fill="#dcefd9"/>
+<line x1="400" y1="102" x2="632" y2="102" stroke="#d9d6cf" stroke-width="1"/>
+<text x="420" y="122" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">5</text>
+<text x="464" y="122" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">1.15 ± 0.05</text>
+<line x1="400" y1="132" x2="632" y2="132" stroke="#d9d6cf" stroke-width="1"/>
+<text x="420" y="152" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">6</text>
+<text x="464" y="152" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">60 ~ 80</text>
+<line x1="400" y1="162" x2="632" y2="162" stroke="#d9d6cf" stroke-width="1"/>
+<text x="420" y="182" font-size="13" fill="#d4483b" text-anchor="middle" font-weight="600">7</text>
+<text x="464" y="182" font-size="13" fill="#0b0b0b" text-anchor="start" font-family="ui-monospace,Menlo,monospace">清晰、完整</text>
+<line x1="400" y1="192" x2="632" y2="192" stroke="#d9d6cf" stroke-width="1"/>
+<rect x="400" y="102" width="232" height="30" rx="0" fill="none" stroke="#d4483b" stroke-width="1.6"/>
+<rect x="40" y="102" width="232" height="30" rx="0" fill="none" stroke="#d4483b" stroke-width="1.6"/>
+<text x="336" y="108" font-size="12" fill="#d4483b" text-anchor="middle">第 5 行不同</text>
+<text x="336" y="160" font-size="12" fill="#2f7a3b" text-anchor="middle">相同</text>
+<path d="M272 147 C 330 147 340 120 398 120" fill="none" stroke="#2f7a3b" stroke-width="1.4" marker-end="url(#arrow-2f7a3b)"/>
+<text x="24" y="254" font-size="13" fill="#52514e" text-anchor="start">第 5 行两家的判定基准不同；DeepSeek 第 5 行的，恰好是千问第 6 行的。两份读数都可疑，重读一次。</text>
+<text x="24" y="276" font-size="13" fill="#52514e" text-anchor="start">几行判定基准相同（合并格）时不算证据：只用和自己上下行都不同的判定基准来比。</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 248" width="680" height="248" font-family="'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif">
+<title>左：按格读的一张小图，红框里是空格，右边邻格的勾越过格线伸进来一笔；右：按条读的一条，表格线是斜的，行号只写在左边</title>
+<defs><marker id="arrow-52514e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52514e"/></marker><marker id="arrow-d4483b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d4483b"/></marker><marker id="arrow-2f7a3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7a3b"/></marker><marker id="arrow-2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f6fdf"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="247" rx="8" fill="#fcfcfb" stroke="#d9d6cf"/>
+<text x="24" y="32" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">按格读：一格一张小图</text>
+<rect x="24" y="46" width="190" height="120" rx="3" fill="#f6f1e4" stroke="#e2dccb" stroke-width="1"/>
+<line x1="64" y1="46" x2="64" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="168" y1="46" x2="168" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="24" y1="68" x2="214" y2="68" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="24" y1="144" x2="214" y2="144" stroke="#9fb0c4" stroke-width="1"/>
+<rect x="64" y="68" width="104" height="76" rx="0" fill="none" stroke="#d4483b" stroke-width="2"/>
+<path d="M150 104 Q160 118 172 128 Q186 96 206 74" fill="none" stroke="#1f3a6b" stroke-width="3"/>
+<text x="24" y="192" font-size="13" fill="#52514e" text-anchor="start">红框里的格是空的，右边邻格的</text>
+<text x="24" y="212" font-size="13" fill="#52514e" text-anchor="start">勾伸进来一笔，小图里看不出</text>
+<text x="24" y="232" font-size="13" fill="#52514e" text-anchor="start">这一笔属于哪一格。</text>
+<text x="276" y="32" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="600">按条读：表是斜的，行号只在左边</text>
+<clipPath id="strip"><rect x="276" y="46" width="380" height="120"/></clipPath>
+<rect x="276" y="46" width="380" height="120" rx="0" fill="#f6f1e4" stroke="#e2dccb" stroke-width="1"/>
+<g clip-path="url(#strip)">
+<line x1="302" y1="30.21" x2="656" y2="60.300000000000004" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="60.21" x2="656" y2="90.30000000000001" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="90.21" x2="656" y2="120.30000000000001" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="120.21" x2="656" y2="150.3" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="150.21" x2="656" y2="180.3" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="180.21" x2="656" y2="210.3" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="302" y1="46" x2="294" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="361" y1="46" x2="353" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="420" y1="46" x2="412" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="479" y1="46" x2="471" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="538" y1="46" x2="530" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="597" y1="46" x2="589" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<line x1="656" y1="46" x2="648" y2="166" stroke="#9fb0c4" stroke-width="1"/>
+<text x="328" y="83.42" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 328 83.42)">2.41</text>
+<text x="387" y="88.435" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 387 88.435)">2.43</text>
+<text x="505" y="98.465" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 505 98.465)">2.40</text>
+<text x="623" y="108.495" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 623 108.495)">2.42</text>
+<text x="288" y="79.0" font-size="15" fill="#d4483b" text-anchor="middle" font-weight="600">5</text>
+<text x="328" y="113.42" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 328 113.42)">1.16</text>
+<text x="446" y="123.45" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 446 123.45)">1.14</text>
+<text x="623" y="138.495" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 623 138.495)">1.15</text>
+<text x="288" y="109.0" font-size="15" fill="#d4483b" text-anchor="middle" font-weight="600">6</text>
+<text x="328" y="143.42000000000002" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 328 143.42000000000002)">72</text>
+<text x="387" y="148.435" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 387 148.435)">70</text>
+<text x="564" y="163.48" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 564 163.48)">71</text>
+<text x="623" y="168.495" font-size="17" fill="#1f3a6b" text-anchor="middle" font-family="'Kaiti SC','STKaiti','KaiTi','Noto Serif SC',serif" transform="rotate(4 623 168.495)">69</text>
+<text x="288" y="139.0" font-size="15" fill="#d4483b" text-anchor="middle" font-weight="600">7</text>
+</g>
+<rect x="276" y="46" width="380" height="120" rx="0" fill="none" stroke="#d9d6cf" stroke-width="1"/>
+<text x="276" y="192" font-size="13" fill="#52514e" text-anchor="start">同一行的字越往右越低，最右边的字已经和</text>
+<text x="276" y="212" font-size="13" fill="#52514e" text-anchor="start">左边的下一个行号差不多高。</text>
+</svg>
